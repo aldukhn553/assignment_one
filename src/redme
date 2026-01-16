@@ -1,0 +1,28 @@
+# Assignment_1 – Data Structures
+
+## Student Information
+- **Name:** ali ahmed ali aldukhn
+- **Group:** 1
+- **Department:** Cyber Security & Networks
+
+---
+
+## Overview
+
+This repository contains **Assignment 1** for the **Data Structures** course.
+The assignment covers the following topics:
+
+- Introduction to Data Structures
+- Arrays
+- Singly Linked List
+- Circular Linked List
+- Doubly Linked List
+
+The project is organized by **Data Structure type**, each with its own **Package**.
+Each **question** is implemented in a separate **Class** with detailed **comments and explanation**.
+Each Package contains a **Main class** to test all functionalities of that Package.
+
+---
+
+## Repository Structure and Explanation
+
